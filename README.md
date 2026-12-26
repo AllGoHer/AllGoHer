@@ -50,7 +50,7 @@ ________________________________________________________________________________
 | Procesos | Herramientas |
 |---------|--------------|
 | Ingesta & Streaming en Tiempo Real | Apache Kafka • Apache Flink • Apache Spark (Structured Streaming) |
-| Procesamiento & Transformación | Apache Spark • DBT • SQL Avanzado • Python |
+| Procesamiento & Transformación | Apache Spark • Apache Iceberg • DBT • SQL Avanzado • Python |
 | Plataformas Cloud & Almacenamiento | Databricks • Microsoft Fabric • Snowflake • Hive Metastore • Delta Lake |
 | Orquestación, Infraestructura & DevOps | Apache Airflow • Docker • Git • Linux |
 | Análisis | SQL  • Power BI  • Data Modeling  • Star Schema  • SCD Type 2 |
@@ -111,6 +111,9 @@ ________________________________________________________________________________
  | SPOTIFY Azure Data Engineering Project | Azure Data Factory, Azure Databricks, Azure SQL DB, Spark Streaming, jinja2, Star Schema, Slowly Changing Dimensions (SCD), DLT, Unity Catalog and  Databricks Asset Bundles For CI/CD | [Clic Aquí](https://github.com/AllGoHer/Spotify-Project/tree/main) |
  | Análisis del Mercado Laboral del Ingeniero de Datos | SQL, DuckDB, Git | [Clic Aquí](https://github.com/AllGoHer/An-lisis-del-Mercado-Laboral-del-Ingeniero-de-Datos/blob/main/README.md) |
  
+ ___________________________________________________________________________________________________________________________________________________________________________________________________________________________
+ # CURSOS DE INGENIRIA DE DATOS
+ ___________________________________________________________________________________________________________________________________________________________________________________________________________________________
  
  |**CURSOS**| **STACK TECNOLOGICO** | **ENLACE AL CURSO** |
  |----------|-----------------------|---------------------|
