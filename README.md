@@ -111,6 +111,8 @@ ________________________________________________________________________________
  | SPOTIFY Azure Data Engineering Project | Azure Data Factory, Azure Databricks, Azure SQL DB, Spark Streaming, jinja2, Star Schema, Slowly Changing Dimensions (SCD), DLT, Unity Catalog and  Databricks Asset Bundles For CI/CD | [Clic Aquí](https://github.com/AllGoHer/Spotify-Project/tree/main) |
  | Análisis del Mercado Laboral del Ingeniero de Datos | SQL, DuckDB, Git | [Clic Aquí](https://github.com/AllGoHer/An-lisis-del-Mercado-Laboral-del-Ingeniero-de-Datos/blob/main/README.md) |
  
+ <br><br>
+ <br><br>
  ___________________________________________________________________________________________________________________________________________________________________________________________________________________________
  # CURSOS DE INGENIRIA DE DATOS
  ___________________________________________________________________________________________________________________________________________________________________________________________________________________________
