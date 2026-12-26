@@ -110,6 +110,11 @@ ________________________________________________________________________________
  | UBER Real-Time Data Engineering Project - Azure Databricks Streaming Project | FastApi + Jinja2, Databricks, Azure Event Hubs (Kafka gestionado), Spark Declarative Pipeline, Azure Data Factory, Spark Structured Streaming, ADLS Gen2, Star Schema y GitHub | [Clic Aquí](https://github.com/AllGoHer/Uber-Real-Time-Data-Engineering-Pipeline) |
  | SPOTIFY Azure Data Engineering Project | Azure Data Factory, Azure Databricks, Azure SQL DB, Spark Streaming, jinja2, Star Schema, Slowly Changing Dimensions (SCD), DLT, Unity Catalog and  Databricks Asset Bundles For CI/CD | [Clic Aquí](https://github.com/AllGoHer/Spotify-Project/tree/main) |
  | Análisis del Mercado Laboral del Ingeniero de Datos | SQL, DuckDB, Git | [Clic Aquí](https://github.com/AllGoHer/An-lisis-del-Mercado-Laboral-del-Ingeniero-de-Datos/blob/main/README.md) |
+ 
+ 
+ |**CURSOS**| **STACK TECNOLOGICO** | **ENLACE AL CURSO** |
+ |----------|-----------------------|---------------------|
+ | Apache Flink | Apache Flink, PyFlink, Flink SQL, PyFlink Table API, PyFlink DataStream API, Apache Kafka,Docker Desktop, Python, Kafbat UI y, VS Code | [Clic Aqui]() |
  | Apache Kafka: Ingeniería de Eventos y Semántica de Producción | Apache Kafka and Docker | [Clic Aquí](https://github.com/AllGoHer/Kafka-for-Data-Enginner) |
  | Apache Iceberg | Iceberg, Spark y SQL | [Clic Aquí](https://github.com/AllGoHer/Apache-Iceberg/tree/main) |
  | PySpark para Ingenieria de Datos | PySpark y Docker | [Clic Aquí](https://github.com/AllGoHer/PySpark-para-Ingenieria-de-Datos) |
