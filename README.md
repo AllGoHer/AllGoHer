@@ -96,7 +96,7 @@ ________________________________________________________________________________
  |**PROYECTO**| **STACK TECNOLOGICO** | **ENLACE AL PROYECTO** |
  |------------|-----------------------|------------------------|
  | Real-Time Supply Chain - AtlasFlow| PostgreSQL, Apache Kafka, Debezium, Apache Flink SQL, Apache Iceberg, RustFS Object Storage, Trino, Apache Superset, Python, Docker & Docker Compose, Prometheus, Grafana y GitHub Action | [Atlas Flow](https://github.com/AllGoHer/Real-Time-Supply-Chain-/blob/main/README.md) |
- | Sistema de Detección de Fraude Bancario en Tiempo Real | Apache Flink, Apache Kafka (KRaft), MySQL, Grafana, Docker y Python | [Clic Aquí](https://github.com/AllGoHer/Sistema-de-Detecci-n-de-Fraude-Bancario-en-Tiempo-Real) |
+ | BankShield - Real-Time Banking Fraud Detection & Risk Analytics | Apache Kafka (KRaft), Apache Flink, PostgreSQL, Grafana, Docker y Python | [Clic Aquí]() |
  | Análisis del sistema eléctrico Inteligente / Smart Grid Analytics | Apache Flink, Apache Kafka, PostgreSQL, Apache Superset | [Clic Aquí](https://github.com/AllGoHer/Smart-Grid-Analytics) |
  | Análisis del Tráfico en Tiempo Real | Apache Kafka, Apache Spark, Docker, Delta Lake, Hive Metastore, PostgreSQL, Pyspark, Power BI | [Clic Aquí](https://github.com/AllGoHer/Trafico-en-Tiempo-Real/tree/main) |
  | Real-Time E-Commerce Pipeline | Kafka, Python & Snowflake | [Clic Aquí](https://github.com/AllGoHer/Real-Time-E-Commerce-Pipeline) |
@@ -109,6 +109,7 @@ ________________________________________________________________________________
  | Walmart Data Engineering Project | Databricks, DBT, Airflow y Docker | [Clic Aquí](https://github.com/AllGoHer/Walmart-Data-Engineering-Project-/tree/main) |  
  | UBER Real-Time Data Engineering Project - Azure Databricks Streaming Project | FastApi + Jinja2, Databricks, Azure Event Hubs (Kafka gestionado), Spark Declarative Pipeline, Azure Data Factory, Spark Structured Streaming, ADLS Gen2, Star Schema y GitHub | [Clic Aquí](https://github.com/AllGoHer/Uber-Real-Time-Data-Engineering-Pipeline) |
  | SPOTIFY Azure Data Engineering Project | Azure Data Factory, Azure Databricks, Azure SQL DB, Spark Streaming, jinja2, Star Schema, Slowly Changing Dimensions (SCD), DLT, Unity Catalog and  Databricks Asset Bundles For CI/CD | [Clic Aquí](https://github.com/AllGoHer/Spotify-Project/tree/main) |
+ | Sistema de Detección de Fraude Bancario en Tiempo Real | Apache Flink, Apache Kafka (KRaft), MySQL, Grafana, Docker y Python | [Clic Aquí](https://github.com/AllGoHer/Sistema-de-Detecci-n-de-Fraude-Bancario-en-Tiempo-Real) |
  | Análisis del Mercado Laboral del Ingeniero de Datos | SQL, DuckDB, Git | [Clic Aquí](https://github.com/AllGoHer/An-lisis-del-Mercado-Laboral-del-Ingeniero-de-Datos/blob/main/README.md) |
  
  <br><br>
