@@ -95,13 +95,14 @@ ________________________________________________________________________________
 
  |**PROYECTO**| **STACK TECNOLOGICO** | **ENLACE AL PROYECTO** |
  |------------|-----------------------|------------------------|
+ | Real-Time-Telecom-CDR-Fraud-Detection-Network-Analytics | Apache Kafka, Apache Flink, Docker, Polar, PostgreSQL, Python y Grafana | [Clic Aquí](https://github.com/AllGoHer/Real-Time-Telecom-CDR-Fraud-Detection-Network-Analytics) |
+ | BankShield - Real-Time Banking Fraud Detection & Risk Analytics | Apache Kafka (KRaft), Apache Flink, PostgreSQL, Grafana, Docker y Python | [Clic Aquí](https://github.com/AllGoHer/BankShield) |
  | Real-Time Supply Chain - AtlasFlow| PostgreSQL, Apache Kafka, Debezium, Apache Flink SQL, Apache Iceberg, RustFS Object Storage, Trino, Apache Superset, Python, Docker & Docker Compose, Prometheus, Grafana y GitHub Action | [Atlas Flow](https://github.com/AllGoHer/Real-Time-Supply-Chain-/blob/main/README.md) |
- | BankShield - Real-Time Banking Fraud Detection & Risk Analytics | Apache Kafka (KRaft), Apache Flink, PostgreSQL, Grafana, Docker y Python | [Clic Aquí]() |
  | Análisis del sistema eléctrico Inteligente / Smart Grid Analytics | Apache Flink, Apache Kafka, PostgreSQL, Apache Superset | [Clic Aquí](https://github.com/AllGoHer/Smart-Grid-Analytics) |
  | Análisis del Tráfico en Tiempo Real | Apache Kafka, Apache Spark, Docker, Delta Lake, Hive Metastore, PostgreSQL, Pyspark, Power BI | [Clic Aquí](https://github.com/AllGoHer/Trafico-en-Tiempo-Real/tree/main) |
  | Real-Time E-Commerce Pipeline | Kafka, Python & Snowflake | [Clic Aquí](https://github.com/AllGoHer/Real-Time-E-Commerce-Pipeline) |
  | Real-Time Flight Operations Data Pipeline | Airflow, Snowflake, Docker, Python | [Clic Aquí](https://github.com/AllGoHer/Real-Time-Flight-Operations-Data-Pipeline) |
- | Real-Time-Telecom-CDR-Fraud-Detection-Network-Analytics | Apache Kafka, Apache Flink, Docker, Polar, PostgreSQL, Python y Grafana | [Clic Aquí](https://github.com/AllGoHer/Real-Time-Telecom-CDR-Fraud-Detection-Network-Analytics) |
+
  | Red Eléctrica Inteligente | Apache Flink, Apache Kafka, PostgreSql, Prometheus, Grafana, Docker, Confluent-Kafka | [Clic Aquí](https://github.com/AllGoHer/Red-Electrica-Inteligente) |
  | Retail Analytics | PySpark, Docker y Power BI | [Clic Aquí](https://github.com/AllGoHer/Retail-Analytics) |
  | Hotel Analytics | Snowflake | [Clic Aquí](https://github.com/AllGoHer/Hotel-Bookings-Analytics) |
