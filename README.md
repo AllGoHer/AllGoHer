@@ -102,7 +102,6 @@ ________________________________________________________________________________
  | Análisis del Tráfico en Tiempo Real | Apache Kafka, Apache Spark, Docker, Delta Lake, Hive Metastore, PostgreSQL, Pyspark, Power BI | [Clic Aquí](https://github.com/AllGoHer/Trafico-en-Tiempo-Real/tree/main) |
  | Real-Time E-Commerce Pipeline | Kafka, Python & Snowflake | [Clic Aquí](https://github.com/AllGoHer/Real-Time-E-Commerce-Pipeline) |
  | Real-Time Flight Operations Data Pipeline | Airflow, Snowflake, Docker, Python | [Clic Aquí](https://github.com/AllGoHer/Real-Time-Flight-Operations-Data-Pipeline) |
-
  | Red Eléctrica Inteligente | Apache Flink, Apache Kafka, PostgreSql, Prometheus, Grafana, Docker, Confluent-Kafka | [Clic Aquí](https://github.com/AllGoHer/Red-Electrica-Inteligente) |
  | Retail Analytics | PySpark, Docker y Power BI | [Clic Aquí](https://github.com/AllGoHer/Retail-Analytics) |
  | Hotel Analytics | Snowflake | [Clic Aquí](https://github.com/AllGoHer/Hotel-Bookings-Analytics) |
