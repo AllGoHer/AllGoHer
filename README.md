@@ -97,6 +97,7 @@ ________________________________________________________________________________
  |------------|-----------------------|------------------------|
  | Real-Time-Telecom-CDR-Fraud-Detection-Network-Analytics | Apache Kafka, Apache Flink, Docker, Polar, PostgreSQL, Python y Grafana | [Clic Aquí](https://github.com/AllGoHer/Real-Time-Telecom-CDR-Fraud-Detection-Network-Analytics) |
  | BankShield - Real-Time Banking Fraud Detection & Risk Analytics | Apache Kafka (KRaft), Apache Flink, PostgreSQL, Grafana, Docker y Python | [Clic Aquí](https://github.com/AllGoHer/BankShield) |
+ | Plataforma Inversa de Observabilidad y Mitigación de Fraude en Tiempo Real para E-Commerce | Apache kafka, Apache Flink, Apache Iceberg, PostgreSql, Grafana Tempo, Docker | [Clic Aquí]() |
  | Real-Time Supply Chain - AtlasFlow| PostgreSQL, Apache Kafka, Debezium, Apache Flink SQL, Apache Iceberg, RustFS Object Storage, Trino, Apache Superset, Python, Docker & Docker Compose, Prometheus, Grafana y GitHub Action | [Atlas Flow](https://github.com/AllGoHer/Real-Time-Supply-Chain-/blob/main/README.md) |
  | Análisis del sistema eléctrico Inteligente / Smart Grid Analytics | Apache Flink, Apache Kafka, PostgreSQL, Apache Superset | [Clic Aquí](https://github.com/AllGoHer/Smart-Grid-Analytics) |
  | Análisis del Tráfico en Tiempo Real | Apache Kafka, Apache Spark, Docker, Delta Lake, Hive Metastore, PostgreSQL, Pyspark, Power BI | [Clic Aquí](https://github.com/AllGoHer/Trafico-en-Tiempo-Real/tree/main) |
